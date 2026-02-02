@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Environments
+.venv
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+#ONNX models
+models/*.onnx
+
+# Ignore Python bytecode
+__pycache__/
+
+#ffmpeg
+tools/*ffmpeg
+
+#audios
+audio/
